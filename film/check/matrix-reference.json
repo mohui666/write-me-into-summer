@@ -1,0 +1,11 @@
+{
+  "frames_checked": {
+    "single": 120,
+    "joint": 242,
+    "restore": 114
+  },
+  "unique_states": 147,
+  "max_probability_error": 7.252290989967491e-10,
+  "replayed_full_continuations": 15,
+  "all_three_on_screen_sentences_exact": true
+}

@@ -1,0 +1,17 @@
+# Only the two input files and the generated local build contain the upstream checkpoint.
+/model/
+/tmp/
+/output/
+/dist/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+.env
+.env.*
+*.log
+film/feature/stills/
+film/feature/*.mp4
+film/feature/review/
+*.tmp

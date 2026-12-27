@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c2834">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; img-src 'self' data: blob:; media-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="把 Galgame 选项换成模型权重。推一推矩阵里的数字，让一个人跑向草地，或让两个人一起出发。">
+<link rel="icon" href="data:,">
+<title>把我写进夏天 · Write Me into Summer</title>
+<style>
+*{box-sizing:border-box;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{width:100%;height:100%;padding:0;margin:0;overflow:hidden;overscroll-behavior:none;touch-action:none;background:radial-gradient(ellipse at 28% 50%,#265261,#071b2c)}
+#stage{position:absolute;left:50%;top:50%;width:min(100vw,177.777778vh);width:min(100vw,177.777778dvh);height:auto;aspect-ratio:16/9;transform:translate(-50%,-50%);display:block;outline:none;box-shadow:0 0 60px #0619295e}
+#loading{position:absolute;inset:0;color:#fffbe7;text-align:center;overflow:auto;display:flex;touch-action:pan-y;background:linear-gradient(132deg,#092b3ccd,#0e3a4fe8 60%,#162c3fc9)}
+#loading section{width:min(94vw,580px);padding:24px 12px;margin:auto;font:15px/1.7 system-ui,sans-serif}
+#loading h1{font:normal clamp(29px,5.6vw,50px) "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.18em;margin:12px auto}
+#loading .en{font:600 11px/1.5 system-ui;letter-spacing:.27em;color:#f9d98a}
+#loading p{margin:14px 0;color:#d3eee8}
+#loading a{display:inline-block;color:#bee9ed;text-underline-offset:4px;user-select:text;-webkit-user-select:text;padding:4px 6px}
+#loading button{font:inherit;cursor:pointer;background:#f9dc93;border:1px solid transparent;color:#12384a;border-radius:32px;padding:8px 19px;margin:5px}
+#loading button+button{background:transparent;color:#f9e6bc;border-color:#f9e6bc}
+#loading button:focus-visible,#loading a:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#loading .line{height:2px;margin:23px auto;background:linear-gradient(to right,transparent,#ffdf95,transparent);width:64%}
+#loading small{display:block;font:13px/1.75 system-ui;color:#abd2d7;max-width:435px;margin:10px auto 0}
+#loading [hidden]{display:none}
+@media(max-height:440px){#loading section{padding:8px}#loading h1{margin:5px;font-size:26px}#loading p,#loading small{margin:6px auto}#loading .line{margin:6px auto}}
+#sr{position:absolute;left:-200vw;width:1px;height:1px;overflow:hidden}
+@media (orientation:portrait){#stage{width:min(100vh,177.777778vw);width:min(100dvh,177.777778vw);transform:translate(-50%,-50%) rotate(90deg)}}
+</style>
+</head>
+<body>
+<canvas id="stage" width="1920" height="1080" tabindex="0" aria-label="把我写进夏天。回车选择，空格继续，方向键切换，Esc 返回。"></canvas>
+<div id="sr" role="status" aria-live="polite"></div>
+<div id="loading"><section>
+<div class="en">WRITE ME INTO SUMMER</div>
+<h1>把我写进夏天</h1>
+<div class="line"></div>
+<p role="status" id="status">正在打开夏日画册…</p>
+<div id="manual" hidden>
+<button type="button" id="retry">重新下载</button><button type="button" id="select">从本机导入</button>
+<input id="pair" type="file" multiple hidden>
+<small>也可以从 Hugging Face 下载下方两个文件，再一起或分次导入。文件只在本机读取，游戏会核对版本。</small>
+<div id="links"></div>
+</div>
+<small id="hint">首次运行会从 Hugging Face 读取 MacroStories 模型与词表，约 90 KB。故事推理和存档都在本机完成。</small>
+<noscript>请开启 JavaScript 后再打开游戏。</noscript>
+</section></div>
+<script>
+const SUMMER={"site":true,"data":null,"images":{"book":"film/web/book.webp","dream":"film/web/dream.webp","garden":"film/web/garden.webp","house":"film/web/house.webp","kite":"film/web/kite.webp","moods":"film/web/moods.webp","notebook":"film/web/notebook.webp","petals":"film/web/petals.webp","pier":"film/web/pier.webp","promise":"film/web/promise.webp","repair":"film/web/repair.webp","run":"film/web/run.webp","sprites":"film/web/sprites.webp","together":"film/web/together.webp","water":"film/web/water.webp","woods":"film/web/woods.webp"},"audio":{"bucket":"film/tracks/bucket.mp3","chime":"film/tracks/chime.mp3","click":"film/tracks/click.mp3","cup":"film/tracks/cup.mp3","page":"film/tracks/page.mp3","paper":"film/tracks/paper.mp3","pour":"film/tracks/pour.mp3","score":"film/tracks/score.mp3","tap":"film/tracks/tap.mp3","turn":"film/tracks/turn.mp3","type":"film/tracks/type.mp3","wind":"film/tracks/wind.mp3"}};
+
+</script>
+<script src="lab/checkpoint.js"></script>
+<script src="lab/engine.js"></script>
+<script src="film/download.js"></script>
+<script src="film/sub/translate.js"></script>
+<script src="film/model.js"></script>
+<script src="film/integrity.js"></script>
+<script src="film/live.js"></script>
+<script src="film/paint.js"></script>
+<script src="film/client.js"></script>
+</body></html>

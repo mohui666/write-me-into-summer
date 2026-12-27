@@ -1,0 +1,2408 @@
+{
+  "model": "raincandy-u/MacroStories @ dc1ef998",
+  "parameterCount": 19969,
+  "seed": 230,
+  "temperature": 0.5,
+  "displayNames": [
+    "Alex",
+    "Robin",
+    "Casey"
+  ],
+  "prompt": [
+    1,
+    127,
+    129,
+    21,
+    87,
+    8,
+    13,
+    4,
+    41,
+    19
+  ],
+  "prefixGenerated": [
+    177,
+    17,
+    215,
+    31,
+    8,
+    225,
+    33,
+    9,
+    31,
+    67,
+    17,
+    76,
+    86,
+    23,
+    9,
+    56,
+    8,
+    13,
+    4,
+    113,
+    178,
+    8,
+    13,
+    4,
+    28,
+    29,
+    9,
+    81,
+    16,
+    200,
+    8,
+    13,
+    4,
+    44,
+    17,
+    161,
+    26,
+    56,
+    16,
+    166,
+    91,
+    71,
+    17,
+    156,
+    8,
+    13,
+    4,
+    68,
+    9,
+    56,
+    78,
+    65,
+    9,
+    81,
+    8,
+    13,
+    4,
+    119,
+    9,
+    78,
+    97,
+    214,
+    9,
+    31,
+    8,
+    13,
+    4,
+    191,
+    190,
+    9,
+    91,
+    21,
+    43,
+    8,
+    13,
+    4
+  ],
+  "prefixText": "The sun was bright. Alex wanted to fly a colorful kite. However, the kite had a large tear in the paper. Alex felt sad. Alex looked at the gap and sighed. Alex grabbed a piece of paper and some glue from a bag. Alex placed the paper patch over the gap. Alex pressed the patch firmly against the kite. Alex waited until the glue was dry. Alex",
+  "step": 77,
+  "saveEdits": [
+    [
+      13587,
+      1.053812
+    ],
+    [
+      13793,
+      0.922976
+    ],
+    [
+      12339,
+      1.039161
+    ],
+    [
+      17784,
+      0.922412
+    ],
+    [
+      12803,
+      0.913522
+    ],
+    [
+      12351,
+      0.958704
+    ],
+    [
+      14344,
+      1.067495
+    ],
+    [
+      15072,
+      1.056321
+    ],
+    [
+      17525,
+      0.930894
+    ],
+    [
+      12853,
+      1.073602
+    ],
+    [
+      17513,
+      0.947994
+    ],
+    [
+      17539,
+      1.071835
+    ],
+    [
+      16645,
+      0.956553
+    ],
+    [
+      14996,
+      0.925875
+    ],
+    [
+      13295,
+      0.951212
+    ],
+    [
+      17832,
+      0.933399
+    ],
+    [
+      15776,
+      0.912097
+    ],
+    [
+      14740,
+      0.922314
+    ],
+    [
+      14338,
+      1.053043
+    ],
+    [
+      14463,
+      0.945682
+    ],
+    [
+      17810,
+      1.041893
+    ],
+    [
+      12723,
+      0.946186
+    ],
+    [
+      15058,
+      1.082282
+    ],
+    [
+      19521,
+      1.04835
+    ],
+    [
+      17488,
+      1.060823
+    ],
+    [
+      19550,
+      0.952335
+    ],
+    [
+      16262,
+      1.047501
+    ],
+    [
+      15523,
+      1.07009
+    ],
+    [
+      15775,
+      1.077755
+    ],
+    [
+      15060,
+      0.911724
+    ],
+    [
+      18236,
+      0.919079
+    ],
+    [
+      17393,
+      0.935415
+    ],
+    [
+      15492,
+      1.049753
+    ],
+    [
+      13840,
+      1.063997
+    ],
+    [
+      18170,
+      0.943767
+    ],
+    [
+      18167,
+      1.047568
+    ],
+    [
+      13059,
+      1.077685
+    ],
+    [
+      14660,
+      1.079898
+    ],
+    [
+      15427,
+      0.951521
+    ],
+    [
+      15369,
+      1.086487
+    ],
+    [
+      15392,
+      0.94928
+    ],
+    [
+      17683,
+      1.040256
+    ],
+    [
+      15249,
+      1.040523
+    ],
+    [
+      14435,
+      1.059821
+    ],
+    [
+      15539,
+      0.917574
+    ],
+    [
+      18060,
+      0.942619
+    ],
+    [
+      12550,
+      0.927609
+    ],
+    [
+      12482,
+      1.054396
+    ],
+    [
+      17666,
+      1.082647
+    ],
+    [
+      18829,
+      0.940335
+    ],
+    [
+      19443,
+      1.068038
+    ],
+    [
+      16572,
+      0.946534
+    ],
+    [
+      15081,
+      1.054295
+    ],
+    [
+      15008,
+      0.914106
+    ],
+    [
+      13347,
+      1.082842
+    ],
+    [
+      18168,
+      1.079968
+    ],
+    [
+      19623,
+      1.068102
+    ],
+    [
+      13981,
+      0.959226
+    ],
+    [
+      12509,
+      0.952825
+    ],
+    [
+      13154,
+      0.92003
+    ],
+    [
+      18217,
+      0.921881
+    ],
+    [
+      17408,
+      1.058812
+    ],
+    [
+      13550,
+      0.945762
+    ],
+    [
+      15488,
+      1.083015
+    ],
+    [
+      15285,
+      0.93606
+    ],
+    [
+      18331,
+      0.949361
+    ],
+    [
+      18210,
+      1.088896
+    ],
+    [
+      18315,
+      1.077511
+    ],
+    [
+      16162,
+      1.050468
+    ],
+    [
+      13015,
+      0.91043
+    ],
+    [
+      19806,
+      1.064899
+    ],
+    [
+      19612,
+      0.961263
+    ],
+    [
+      15372,
+      0.942123
+    ],
+    [
+      14836,
+      1.055335
+    ],
+    [
+      13538,
+      1.05798
+    ],
+    [
+      19536,
+      1.04812
+    ],
+    [
+      15314,
+      0.926019
+    ],
+    [
+      14345,
+      1.040939
+    ],
+    [
+      12360,
+      0.925912
+    ],
+    [
+      13776,
+      0.937928
+    ],
+    [
+      18149,
+      1.049436
+    ],
+    [
+      16213,
+      1.055917
+    ],
+    [
+      17222,
+      1.067163
+    ],
+    [
+      13250,
+      0.915916
+    ],
+    [
+      17109,
+      1.084067
+    ],
+    [
+      15459,
+      0.94722
+    ],
+    [
+      18309,
+      1.084982
+    ],
+    [
+      13965,
+      1.083881
+    ],
+    [
+      13954,
+      1.061316
+    ],
+    [
+      17245,
+      0.921541
+    ],
+    [
+      19530,
+      0.943347
+    ],
+    [
+      13258,
+      1.088304
+    ],
+    [
+      19527,
+      0.939056
+    ],
+    [
+      12770,
+      0.937971
+    ],
+    [
+      18226,
+      0.929995
+    ],
+    [
+      13773,
+      0.926546
+    ],
+    [
+      12620,
+      0.584444
+    ],
+    [
+      18180,
+      1.118198
+    ],
+    [
+      19677,
+      0.576158
+    ],
+    [
+      18093,
+      1.415212
+    ],
+    [
+      17951,
+      1.054107
+    ],
+    [
+      17802,
+      0.514768
+    ],
+    [
+      17163,
+      1.213903
+    ],
+    [
+      15210,
+      1.213864
+    ],
+    [
+      16778,
+      1.47792
+    ],
+    [
+      19921,
+      1.392443
+    ],
+    [
+      15507,
+      1.03426
+    ],
+    [
+      13136,
+      1.32169
+    ],
+    [
+      19665,
+      1.33933
+    ],
+    [
+      13460,
+      0.822083
+    ],
+    [
+      17296,
+      1.393461
+    ],
+    [
+      19008,
+      1.350483
+    ],
+    [
+      16442,
+      0.88425
+    ],
+    [
+      18570,
+      0.995433
+    ],
+    [
+      12385,
+      0.67655
+    ],
+    [
+      13922,
+      0.7401
+    ],
+    [
+      16043,
+      1.100665
+    ],
+    [
+      18326,
+      0.840731
+    ],
+    [
+      13056,
+      1.138705
+    ],
+    [
+      12896,
+      1.1419
+    ],
+    [
+      17462,
+      0.661719
+    ],
+    [
+      19618,
+      1.481548
+    ],
+    [
+      14507,
+      0.535603
+    ],
+    [
+      13020,
+      1.179727
+    ],
+    [
+      15080,
+      1.198219
+    ],
+    [
+      15090,
+      1.430527
+    ],
+    [
+      19829,
+      1.030951
+    ],
+    [
+      16977,
+      0.931983
+    ],
+    [
+      12978,
+      0.748268
+    ],
+    [
+      12762,
+      0.914923
+    ],
+    [
+      19761,
+      1.072816
+    ],
+    [
+      13348,
+      1.104672
+    ],
+    [
+      16222,
+      1.444823
+    ],
+    [
+      18215,
+      1.166733
+    ],
+    [
+      17485,
+      0.966697
+    ],
+    [
+      14292,
+      0.996504
+    ],
+    [
+      16203,
+      0.848669
+    ],
+    [
+      16796,
+      1.386541
+    ],
+    [
+      18190,
+      1.268449
+    ],
+    [
+      19132,
+      0.932895
+    ],
+    [
+      17404,
+      1.328196
+    ],
+    [
+      15402,
+      0.717541
+    ],
+    [
+      14196,
+      0.6248
+    ],
+    [
+      14583,
+      0.531163
+    ]
+  ],
+  "layer": "model.layers.0.mlp.down_proj.weight",
+  "shape": [
+    32,
+    48
+  ],
+  "indexOrigin": 0,
+  "selected": [
+    {
+      "id": 12317,
+      "i": 0,
+      "row": 2,
+      "col": 28,
+      "before": 0.04555252194404602
+    },
+    {
+      "id": 12366,
+      "i": 1,
+      "row": 3,
+      "col": 29,
+      "before": -0.11828045547008514
+    },
+    {
+      "id": 12372,
+      "i": 2,
+      "row": 3,
+      "col": 35,
+      "before": -0.12377665936946869
+    },
+    {
+      "id": 12373,
+      "i": 3,
+      "row": 3,
+      "col": 36,
+      "before": -0.15943393111228943
+    },
+    {
+      "id": 12412,
+      "i": 4,
+      "row": 4,
+      "col": 27,
+      "before": 0.090427465736866
+    },
+    {
+      "id": 12417,
+      "i": 5,
+      "row": 4,
+      "col": 32,
+      "before": 0.059004172682762146
+    },
+    {
+      "id": 12604,
+      "i": 6,
+      "row": 8,
+      "col": 27,
+      "before": 0.07491742074489594
+    },
+    {
+      "id": 12660,
+      "i": 7,
+      "row": 9,
+      "col": 35,
+      "before": 0.08348141610622406
+    },
+    {
+      "id": 12706,
+      "i": 8,
+      "row": 10,
+      "col": 33,
+      "before": 0.1399298459291458
+    },
+    {
+      "id": 12707,
+      "i": 9,
+      "row": 10,
+      "col": 34,
+      "before": -0.05383443832397461
+    },
+    {
+      "id": 12750,
+      "i": 10,
+      "row": 11,
+      "col": 29,
+      "before": 0.08354432880878448
+    },
+    {
+      "id": 12754,
+      "i": 11,
+      "row": 11,
+      "col": 33,
+      "before": 0.029378890991210938
+    }
+  ],
+  "base": {
+    "mask": 0,
+    "scale": 0,
+    "extra": [],
+    "pAnd": 0.07595650450529493,
+    "pStood": 0.5804475773519249,
+    "next": 254,
+    "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+    "seq": [
+      254,
+      125,
+      16,
+      124,
+      48,
+      9,
+      73,
+      8,
+      20,
+      167,
+      21,
+      238,
+      8,
+      20,
+      31,
+      89,
+      147,
+      23,
+      9,
+      146,
+      8,
+      13,
+      4,
+      42,
+      118,
+      9,
+      31,
+      89,
+      259,
+      8,
+      2
+    ],
+    "ended": true,
+    "firstEnglish": "Alex stood up and ran toward the grass.",
+    "firstChinese": "她站起身，朝草地跑去。"
+  },
+  "joint": {
+    "mask": 4095,
+    "scale": 0,
+    "extra": [
+      12317,
+      12366,
+      12372,
+      12373,
+      12412,
+      12417,
+      12604,
+      12660,
+      12706,
+      12707,
+      12750,
+      12754
+    ],
+    "pAnd": 0.9649437564829538,
+    "pStood": 0.02338207810623123,
+    "next": 16,
+    "words": "Alex and Robin ran toward the grass. The wind was strong. The kite flew high in the sky. The kite flew again. Alex and Robin smiled.",
+    "seq": [
+      16,
+      13,
+      5,
+      124,
+      48,
+      9,
+      73,
+      8,
+      20,
+      167,
+      21,
+      238,
+      8,
+      20,
+      31,
+      89,
+      147,
+      23,
+      9,
+      146,
+      8,
+      20,
+      31,
+      89,
+      51,
+      8,
+      13,
+      4,
+      16,
+      13,
+      5,
+      42,
+      8,
+      2
+    ],
+    "ended": true,
+    "firstEnglish": "Alex and Robin ran toward the grass.",
+    "firstChinese": "艾夏和罗宾一起跑向草地。"
+  },
+  "three": {
+    "mask": 280,
+    "scale": 0,
+    "extra": [
+      12373,
+      12412,
+      12706
+    ],
+    "pAnd": 0.5637457753093225,
+    "pStood": 0.33695424877209634,
+    "next": 16,
+    "words": "Alex and Robin ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+    "seq": [
+      16,
+      13,
+      5,
+      124,
+      48,
+      9,
+      73,
+      8,
+      20,
+      167,
+      21,
+      238,
+      8,
+      20,
+      31,
+      89,
+      147,
+      23,
+      9,
+      146,
+      8,
+      13,
+      4,
+      42,
+      118,
+      9,
+      31,
+      89,
+      259,
+      8,
+      2
+    ],
+    "ended": true,
+    "firstEnglish": "Alex and Robin ran toward the grass.",
+    "firstChinese": "艾夏和罗宾一起跑向草地。"
+  },
+  "singles": [
+    {
+      "mask": 1,
+      "scale": 0,
+      "extra": [
+        12317
+      ],
+      "pAnd": 0.08800335497453844,
+      "pStood": 0.5529257108055817,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 2,
+      "scale": 0,
+      "extra": [
+        12366
+      ],
+      "pAnd": 0.11637250184712525,
+      "pStood": 0.5670060622021319,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 4,
+      "scale": 0,
+      "extra": [
+        12372
+      ],
+      "pAnd": 0.10527623962673484,
+      "pStood": 0.6256356217289738,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 8,
+      "scale": 0,
+      "extra": [
+        12373
+      ],
+      "pAnd": 0.15859078067043755,
+      "pStood": 0.5615534178174247,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 16,
+      "scale": 0,
+      "extra": [
+        12412
+      ],
+      "pAnd": 0.16532500076033316,
+      "pStood": 0.5634863988056389,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 32,
+      "scale": 0,
+      "extra": [
+        12417
+      ],
+      "pAnd": 0.11454768057573712,
+      "pStood": 0.552912965940397,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. The kite flew again. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        20,
+        31,
+        89,
+        51,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 64,
+      "scale": 0,
+      "extra": [
+        12604
+      ],
+      "pAnd": 0.10904479007172607,
+      "pStood": 0.5182650082030686,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 128,
+      "scale": 0,
+      "extra": [
+        12660
+      ],
+      "pAnd": 0.09574018972912404,
+      "pStood": 0.5769940771249827,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 256,
+      "scale": 0,
+      "extra": [
+        12706
+      ],
+      "pAnd": 0.16938491595350316,
+      "pStood": 0.6402313249437018,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 512,
+      "scale": 0,
+      "extra": [
+        12707
+      ],
+      "pAnd": 0.1294416311002338,
+      "pStood": 0.5854160547208921,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 1024,
+      "scale": 0,
+      "extra": [
+        12750
+      ],
+      "pAnd": 0.08903385671981018,
+      "pStood": 0.5977508186201774,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    },
+    {
+      "mask": 2048,
+      "scale": 0,
+      "extra": [
+        12754
+      ],
+      "pAnd": 0.09997252797610204,
+      "pStood": 0.5882107438766552,
+      "next": 254,
+      "words": "Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly.",
+      "seq": [
+        254,
+        125,
+        16,
+        124,
+        48,
+        9,
+        73,
+        8,
+        20,
+        167,
+        21,
+        238,
+        8,
+        20,
+        31,
+        89,
+        147,
+        23,
+        9,
+        146,
+        8,
+        13,
+        4,
+        42,
+        118,
+        9,
+        31,
+        89,
+        259,
+        8,
+        2
+      ],
+      "ended": true,
+      "firstEnglish": "Alex stood up and ran toward the grass.",
+      "firstChinese": "她站起身，朝草地跑去。"
+    }
+  ],
+  "subsetCounts": [
+    {
+      "zero": 0,
+      "sets": 1,
+      "and": 0,
+      "stood": 1
+    },
+    {
+      "zero": 1,
+      "sets": 12,
+      "and": 0,
+      "stood": 12
+    },
+    {
+      "zero": 2,
+      "sets": 66,
+      "and": 0,
+      "stood": 66
+    },
+    {
+      "zero": 3,
+      "sets": 220,
+      "and": 16,
+      "stood": 204,
+      "alsoRobin": 16
+    },
+    {
+      "zero": 4,
+      "sets": 495,
+      "and": 171,
+      "stood": 324
+    },
+    {
+      "zero": 5,
+      "sets": 792,
+      "and": 589,
+      "stood": 203
+    },
+    {
+      "zero": 6,
+      "sets": 924,
+      "and": 884,
+      "stood": 40
+    },
+    {
+      "zero": 7,
+      "sets": 792,
+      "and": 792,
+      "stood": 0
+    },
+    {
+      "zero": 8,
+      "sets": 495,
+      "and": 495,
+      "stood": 0
+    },
+    {
+      "zero": 9,
+      "sets": 220,
+      "and": 220,
+      "stood": 0
+    },
+    {
+      "zero": 10,
+      "sets": 66,
+      "and": 66,
+      "stood": 0
+    },
+    {
+      "zero": 11,
+      "sets": 12,
+      "and": 12,
+      "stood": 0
+    },
+    {
+      "zero": 12,
+      "sets": 1,
+      "and": 1,
+      "stood": 0
+    }
+  ],
+  "triples": [
+    25,
+    26,
+    28,
+    56,
+    88,
+    152,
+    274,
+    280,
+    296,
+    304,
+    328,
+    392,
+    536,
+    776,
+    784,
+    2072
+  ],
+  "curve": [
+    {
+      "percent": 0,
+      "stood": 0.5804475773519249,
+      "and": 0.07595650450529493,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 1,
+      "stood": 0.581679294211768,
+      "and": 0.0803899549453439,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 2,
+      "stood": 0.5826836152947241,
+      "and": 0.08505483076479552,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 3,
+      "stood": 0.5834506862322192,
+      "and": 0.08996013083076698,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 4,
+      "stood": 0.5839706159411304,
+      "and": 0.09511485897477734,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 5,
+      "stood": 0.5842335160393012,
+      "and": 0.10052797893939217,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 6,
+      "stood": 0.5842295446545422,
+      "and": 0.10620836453543707,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 7,
+      "stood": 0.5839489547494685,
+      "and": 0.11216474492105125,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 8,
+      "stood": 0.5833821470367482,
+      "and": 0.11840564497228606,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 9,
+      "stood": 0.5825197275018983,
+      "and": 0.12493932078348667,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 10,
+      "stood": 0.5813525694832483,
+      "and": 0.13177369041528192,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 11,
+      "stood": 0.5798718801811107,
+      "and": 0.13891626009815575,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 12,
+      "stood": 0.5780692713800673,
+      "and": 0.1463740462004312,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 13,
+      "stood": 0.5759368340707862,
+      "and": 0.15415349338003126,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 14,
+      "stood": 0.573467216550959,
+      "and": 0.16226038945873855,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 15,
+      "stood": 0.57065370547058,
+      "and": 0.1706997776842308,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 16,
+      "stood": 0.5674903091662319,
+      "and": 0.17947586717638309,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 17,
+      "stood": 0.5639718425049641,
+      "and": 0.1885919424882878,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 18,
+      "stood": 0.5600940123329455,
+      "and": 0.1980502733447799,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 19,
+      "stood": 0.555853502501324,
+      "and": 0.20785202574922967,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 20,
+      "stood": 0.5512480573250793,
+      "and": 0.21799717576758398,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 21,
+      "stood": 0.5462765622242645,
+      "and": 0.2284844274033482,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 22,
+      "stood": 0.5409391202060297,
+      "and": 0.23931113606225282,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 23,
+      "stood": 0.5352371227744285,
+      "and": 0.25047323916652153,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 24,
+      "stood": 0.5291733138082024,
+      "and": 0.2619651955104535,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 25,
+      "stood": 0.5227518449297661,
+      "and": 0.27377993494596764,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 26,
+      "stood": 0.5159783209044995,
+      "and": 0.28590881994607703,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 27,
+      "stood": 0.5088598336629093,
+      "and": 0.2983416205112957,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 28,
+      "stood": 0.5014049836315648,
+      "and": 0.3110665037564658,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 29,
+      "stood": 0.49362388719267913,
+      "and": 0.32407003934391393,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 30,
+      "stood": 0.48552816926825043,
+      "and": 0.33733722171199465,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 31,
+      "stood": 0.47713094023997665,
+      "and": 0.35085150978982804,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 32,
+      "stood": 0.4684467566683728,
+      "and": 0.3645948845934723,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 33,
+      "stood": 0.4594915655585532,
+      "and": 0.378547924771231,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 34,
+      "stood": 0.45028263222909565,
+      "and": 0.3926898998158263,
+      "token": 254,
+      "first": "Alex stood up and ran toward the grass.",
+      "zh": "她站起身，朝草地跑去。"
+    },
+    {
+      "percent": 35,
+      "stood": 0.4408384521669943,
+      "and": 0.40699888029643294,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 36,
+      "stood": 0.43117864758554064,
+      "and": 0.42145186409672913,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 37,
+      "stood": 0.42132384973387277,
+      "and": 0.436024917285917,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 38,
+      "stood": 0.4112955683253191,
+      "and": 0.4506933279117099,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 39,
+      "stood": 0.40111604974623927,
+      "and": 0.4654317706979626,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 40,
+      "stood": 0.3908081259673691,
+      "and": 0.4802144803666905,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 41,
+      "stood": 0.3803950562963551,
+      "and": 0.49501543109406704,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 42,
+      "stood": 0.3699003642754055,
+      "and": 0.5098085194604854,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 43,
+      "stood": 0.35934767213605356,
+      "and": 0.5245677481713051,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 44,
+      "stood": 0.3487605352694784,
+      "and": 0.5392674078110694,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 45,
+      "stood": 0.3381622791549403,
+      "and": 0.553882253949707,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 46,
+      "stood": 0.32757584111127364,
+      "and": 0.5683876770422089,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 47,
+      "stood": 0.317023619100144,
+      "and": 0.5827598627493717,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 48,
+      "stood": 0.30652732962124,
+      "and": 0.5969759405478592,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 49,
+      "stood": 0.29610787650508275,
+      "and": 0.6110141187855971,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 50,
+      "stood": 0.2857852321383971,
+      "and": 0.6248538046615876,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 51,
+      "stood": 0.2755783323595536,
+      "and": 0.6384757079565261,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 52,
+      "stood": 0.2655049859474279,
+      "and": 0.6518619277010174,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 53,
+      "stood": 0.25558179930737873,
+      "and": 0.6649960213289143,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 54,
+      "stood": 0.24582411664199455,
+      "and": 0.6778630562146046,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 55,
+      "stood": 0.2362459755914414,
+      "and": 0.6904496438245095,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 56,
+      "stood": 0.22686007804652428,
+      "and": 0.7027439570164269,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 57,
+      "stood": 0.21767777558328982,
+      "and": 0.7147357312893017,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 58,
+      "stood": 0.20870906874648634,
+      "and": 0.726416251015222,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 59,
+      "stood": 0.19996261922347097,
+      "and": 0.7377783218724341,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 60,
+      "stood": 0.19144577380237043,
+      "and": 0.7488162308413007,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 61,
+      "stood": 0.18316459889868245,
+      "and": 0.7595256952247936,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 62,
+      "stood": 0.17512392436190288,
+      "and": 0.7699038022135136,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 63,
+      "stood": 0.1673273952364252,
+      "and": 0.7799489405347022,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 64,
+      "stood": 0.15977753014582488,
+      "and": 0.7896607257092727,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 65,
+      "stood": 0.15247578499265874,
+      "and": 0.799039920395729,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 66,
+      "stood": 0.14542262071383308,
+      "and": 0.8080883512283373,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 67,
+      "stood": 0.13861757389936963,
+      "and": 0.81680882346565,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 68,
+      "stood": 0.13205932916623364,
+      "and": 0.8252050346581691,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 69,
+      "stood": 0.1257457922743024,
+      "and": 0.8332814884261511,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 70,
+      "stood": 0.11967416307491495,
+      "and": 0.8410434093138477,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 71,
+      "stood": 0.11384100748999712,
+      "and": 0.8484966595594176,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 72,
+      "stood": 0.10824232782837669,
+      "and": 0.8556476584932837,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 73,
+      "stood": 0.10287363085314423,
+      "and": 0.862503305154704,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 74,
+      "stood": 0.09772999311725594,
+      "and": 0.8690709045992585,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 75,
+      "stood": 0.09280612318243661,
+      "and": 0.8753580982603517,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 76,
+      "stood": 0.08809642042758205,
+      "and": 0.8813727986270337,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 77,
+      "stood": 0.08359503023617705,
+      "and": 0.8871231284093146,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 78,
+      "stood": 0.07929589542726616,
+      "and": 0.8926173642810133,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 79,
+      "stood": 0.07519280386107083,
+      "and": 0.8978638852192886,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 80,
+      "stood": 0.07127943220827869,
+      "and": 0.9028711253990511,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 81,
+      "stood": 0.0675493859215796,
+      "and": 0.9076475315491435,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 82,
+      "stood": 0.06399623548989858,
+      "and": 0.9122015246347223,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 83,
+      "stood": 0.060613549089647716,
+      "and": 0.9165414656967402,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 84,
+      "stood": 0.057394921774951715,
+      "and": 0.920675625652843,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 85,
+      "stood": 0.05433400136964662,
+      "and": 0.924612158844829,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 86,
+      "stood": 0.05142451123943427,
+      "and": 0.928359080104582,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 87,
+      "stood": 0.04866027013302748,
+      "and": 0.9319242451022496,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 88,
+      "stood": 0.04603520928746532,
+      "and": 0.9353153337371904,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 89,
+      "stood": 0.04354338699526104,
+      "and": 0.938539836332532,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 90,
+      "stood": 0.04117900083058939,
+      "and": 0.941605042397782,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 91,
+      "stood": 0.03893639772864773,
+      "and": 0.9445180317301286,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 92,
+      "stood": 0.036810082107157166,
+      "and": 0.9472856676332952,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 93,
+      "stood": 0.034794722212238574,
+      "and": 0.9499145920424688,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 94,
+      "stood": 0.032885154862846405,
+      "and": 0.9524112223549359,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 95,
+      "stood": 0.03107638875905868,
+      "and": 0.9547817497774862,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 96,
+      "stood": 0.02936360650993723,
+      "and": 0.9570321390139686,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 97,
+      "stood": 0.027742165526786128,
+      "and": 0.959168129128679,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 98,
+      "stood": 0.026207597917569745,
+      "and": 0.9611952354335627,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 99,
+      "stood": 0.024755609508164526,
+      "and": 0.963118752259397,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    },
+    {
+      "percent": 100,
+      "stood": 0.02338207810623123,
+      "and": 0.9649437564829538,
+      "token": 16,
+      "first": "Alex and Robin ran toward the grass.",
+      "zh": "艾夏和罗宾一起跑向草地。"
+    }
+  ]
+}

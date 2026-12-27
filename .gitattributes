@@ -1,0 +1,11 @@
+* text=auto
+*.js text eol=lf
+*.cjs text eol=lf
+*.sh text eol=lf
+*.mp3 binary
+*.m4a binary
+*.jpg binary
+*.webp binary
+film/sub/weights.json -diff linguist-generated
+film/check/*.json linguist-generated
+index.html linguist-generated

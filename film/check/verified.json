@@ -1,0 +1,117 @@
+{
+  "check": "FP64 reference replay; seed 230; full softmax temperature 0.5; 13251 untouched",
+  "verified_paths": 10,
+  "tokens": 1152,
+  "stories": [
+    {
+      "branch": "water",
+      "end": 0,
+      "first": 96,
+      "extra": 48,
+      "tokens": 117,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.018886088231321096,
+      "text": "The sun was bright. Alex wanted to water a dry flower in the village garden. The flower looked thirsty in the dirt. Alex grabbed a full bucket. The bucket was too heavy for Alex to lift. Alex looked at the bucket and sighed. Alex saw a small cup nearby. Alex took a small cup. Alex dipped the cup into the bucket. Alex walked to the flower and poured the water. Alex returned to the bucket and did this again and again. After many trips, the flower got enough water. The petals looked fresh and bright. Alex smiled at the flower."
+    },
+    {
+      "branch": "water",
+      "end": 1,
+      "first": 96,
+      "extra": 48,
+      "tokens": 121,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.02266694518331036,
+      "text": "The sun was bright. Alex wanted to water a dry flower in the village garden. The flower looked thirsty in the dirt. Alex grabbed a full bucket. The bucket was too heavy for Alex to lift. Alex looked at the bucket and sighed. Alex saw a small cup nearby. Alex took a small cup. Alex dipped the cup into the bucket. Alex walked to the flower and poured the water. Alex returned to the bucket and did it again. Alex made several trips across the grass. Alex and Robin watched the flower. The flower got enough water and looked happy in the sun."
+    },
+    {
+      "branch": "kite",
+      "end": 0,
+      "first": 96,
+      "extra": 48,
+      "tokens": 107,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.10965270601488619,
+      "text": "The sun was bright. Alex wanted to fly a colorful kite. However, the kite had a large tear in the paper. Alex felt sad. Alex looked at the gap and sighed. Alex grabbed a piece of paper and some glue from a bag. Alex placed the paper patch over the gap. Alex pressed the patch firmly against the kite. Alex waited until the glue was dry. Alex stood up and ran toward the grass. The wind was strong. The kite flew high in the sky. Alex smiled because the kite flew perfectly."
+    },
+    {
+      "branch": "kite",
+      "end": 1,
+      "first": 96,
+      "extra": 96,
+      "tokens": 100,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.06419785308925618,
+      "text": "The sun was bright. Alex wanted to fly a colorful kite. However, the kite had a large tear in the paper. Alex felt sad. Alex looked at the gap and sighed. Alex grabbed a piece of paper and some glue from a bag. Alex placed the paper patch over the tear. Alex pressed the patch down firmly. Alex waited until the glue was dry. Alex and Robin stood up and ran toward the wind. The kite flew high in the sky. Alex was very happy."
+    },
+    {
+      "branch": "book",
+      "end": 0,
+      "first": 64,
+      "extra": 48,
+      "tokens": 115,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.0035636085843382403,
+      "text": "The sun was bright. Alex wanted to return a red book to Robin. They walked along the village path. The path was muddy. Alex stopped at the edge of the mud. Alex saw several dry flat stones in the middle of the mud. Alex stepped onto the first stone. They balanced carefully on the dry stones. They moved to the next stone and kept their balance. They reached the other side of the mud. Alex walked to the house nearby. Alex arrived at the door and opened it. Robin smiled and received the red book. Alex smiled at Robin."
+    },
+    {
+      "branch": "book",
+      "end": 1,
+      "first": 64,
+      "extra": 96,
+      "tokens": 117,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.030798772308539668,
+      "text": "The sun was bright. Alex wanted to return a red book to Robin. They walked along the village path. The path was muddy. Alex stopped at the edge of the mud. Alex saw several dry flat stones in the middle of the mud. Alex stepped onto the first stone. They balanced carefully on the dry stones. They moved slowly and kept their balance. They moved across the gap between the stones. Alex walked to the house. Alex reached the door and opened it. Robin smiled. \"Robin, I brought the book,\" Alex said. Robin received the red book."
+    },
+    {
+      "branch": "house",
+      "end": 0,
+      "first": 96,
+      "extra": 117,
+      "tokens": 105,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.059108877155193085,
+      "text": "The sun was bright. Alex wanted to build a small birdhouse near the woods. Alex and Robin worked together in the yard. The wooden board kept falling over. Alex and Robin tried to fix it. Robin gripped the board carefully to keep it steady. Alex took a hammer and nails. Alex tapped the nails into the wood. They pressed the pieces together. They worked together until the birdhouse was finished. Alex and Robin finished and placed the birdhouse in a tree. Alex and Robin smiled. They were happy."
+    },
+    {
+      "branch": "house",
+      "end": 1,
+      "first": 96,
+      "extra": 43,
+      "tokens": 123,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.011408101857149688,
+      "text": "The sun was bright. Alex wanted to build a small birdhouse near the woods. Alex and Robin worked together in the yard. The wooden board kept falling over. Alex and Robin tried to fix it. Robin gripped the board carefully to keep it steady. Alex took the hammer and nails. Alex tapped the nails into the wood. They pressed the nails into the wood. They worked together to fix the pieces. The birdhouse was finished. Alex and Robin carried the birdhouse toward a tree. The birds flew toward the small birdhouse. Alex placed the birdhouse high in the tree. The birds stayed in the tree."
+    },
+    {
+      "branch": "dream",
+      "end": 0,
+      "first": 182,
+      "extra": 144,
+      "tokens": 114,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.0006033669499423411,
+      "text": "The sun was bright. Alex wanted to fly a dry flower in the village garden. The flower needed water. Alex grabbed a large bucket. The bucket was full of water, but it was too heavy for Alex. Alex looked at the bucket and sighed. Alex grabbed a small cup. Alex dipped the cup into the bucket. Alex walked to the flower and poured the water. Alex went back to the bucket. Alex made several trips. Alex walked toward the flower. Alex poured and poured. Finally, the flower got enough water. The petals looked fresh."
+    },
+    {
+      "branch": "dream",
+      "end": 1,
+      "first": 182,
+      "extra": 40,
+      "tokens": 133,
+      "eos": true,
+      "change_vs_no_second": true,
+      "smallest_sample_margin": 0.03263321477446546,
+      "text": "The sun was bright. Alex wanted to fly a dry flower in the village garden. The flower needed water. Alex grabbed a large bucket. The bucket was full of water, but it was too heavy for Alex. Alex looked at the bucket and sighed. Alex grabbed a small cup. Alex dipped the cup into the bucket. Alex walked to the flower. Alex poured the water onto the soil. Alex made several trips back and forth. Alex and Robin worked together. Alex poured more water into the dry soil. Finally, the flower got enough water. The petals looked fresh and the flower flew again. Alex smiled because the work was done."
+    }
+  ]
+}
