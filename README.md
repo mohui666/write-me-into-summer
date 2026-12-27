@@ -1,6 +1,6 @@
 # 把我写进夏天 · Write Me into Summer
 
-**[在线试玩](https://mohui666.github.io/write-me-into-summer/)　·　[下载单文件版](https://github.com/mohui666/write-me-into-summer/releases/latest/download/Write-Me-into-Summer.html)　·　[复现实验](EXPERIMENT.md)**
+**[在线试玩](https://mohui666.github.io/write-me-into-summer/)　·　[B 站 60 秒演示](https://www.bilibili.com/video/BV1cg2LzyEyD/)　·　[下载单文件版](https://github.com/mohui666/write-me-into-summer/releases/latest/download/Write-Me-into-Summer.html)　·　[复现实验](EXPERIMENT.md)**
 
 艾夏一个人跑向草地。读回同一份存档，把矩阵里的三个数改成零。再读一遍，罗宾跟她一起跑了。
 
@@ -36,7 +36,7 @@
 | [权重编辑](film/model.js) · [路线参数](film/routes.json) | 选择、组合和恢复一组标量 |
 | [逐词推理](film/live.js) · [字幕](film/sub/translate.js) · [界面](film/paint.js) | 把本地推理接到游戏画面 |
 | [筛选](scripts/scout.py) · [穷举](scripts/subsets.cjs) · [独立复算](film/feature/verify.py) | 查验从 12 格到 3 格的过程 |
-| [短片时间线](film/feature/director.cjs) · [导出](scripts/render.sh) | 用同一引擎的实际输出重建 60 秒权重篇 |
+| [短片时间线](film/feature/director.cjs) · [导出](scripts/render.sh) · [投稿封面](film/feature/poster.cjs) | 用同一引擎的实际输出重建 60 秒权重篇和双比例封面 |
 
 ## 本地开发
 

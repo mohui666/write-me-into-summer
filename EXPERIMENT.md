@@ -1,6 +1,6 @@
 # 怎样把第二个人写进第九句
 
-[返回游戏](README.md) · [原始数值和前文](film/check/matrix.json) · [全部开关结果](film/check/subsets.json)
+[返回游戏](README.md) · [B 站演示](https://www.bilibili.com/video/BV1cg2LzyEyD/) · [原始数值和前文](film/check/matrix.json) · [全部开关结果](film/check/subsets.json)
 
 ## 同一份存档，三次续写
 
@@ -72,10 +72,14 @@ python3 film/feature/verify.py
 ### 浏览器、字幕和短片
 
 - 运行 `node film/build.cjs` 后，在能加载 Playwright 及 Chromium 的环境运行 `node scripts/browser-test.cjs`。可通过 `CHROME_BIN` 指定浏览器程序。脚本在全新测试环境中加载下载版，检查三种输出和音频，再模拟断网重开。
+- 传入试玩地址和 `--phone` 可用竖屏触控模拟检查线上游戏。运行 `node scripts/browser-test.cjs --import` 会模拟上游不可达，检查校验失败提示和分次导入，需要本地已备好两个上游文件。
 - [字幕训练脚本](film/sub/train.py)用 PyTorch 和校订例句训练独立的小模型。游戏直接使用[随附参数](film/sub/weights.json)，无需训练。自行重新训练会覆盖这份文件。
 - 短片由程序按时间线渲染。重建需要 FFmpeg、ffprobe、npm 和中文字体。下列命令使用随附的 WebP 插画及混好的 AAC 声轨，输出 `output/weights.mp4`。投稿母版使用高分辨率原画，压缩与系统字体会造成像素差异。游戏中的推理交互可以直接在浏览器重做。
 
 ```sh
 npm ci --prefix film
 sh scripts/render.sh
+node film/feature/poster.cjs
 ```
+
+[封面脚本](film/feature/poster.cjs)直接从三格实验读取热图、归零坐标和概率，在 `output/poster/` 下输出 16∶9 封面及 4∶3 首页缩略图预览。

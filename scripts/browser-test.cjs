@@ -5,11 +5,15 @@ const {pathToFileURL}=require('node:url');
 const path=require('node:path'),fs=require('node:fs');
 const root=path.join(__dirname,'..'),ref=require('../film/check/matrix.json');
 const game=pathToFileURL(path.join(root,'dist/Write-Me-into-Summer.html')).href;
-const url=process.argv[2]||game;
+const url=process.argv.slice(2).find(x=>!x.startsWith('--'))||game;
 const manual=process.argv.includes('--import');
+const phone=process.argv.includes('--phone');
 (async()=>{
   const browser=await chromium.launch({executablePath:process.env.CHROME_BIN||undefined,headless:true,args:['--mute-audio']});
-  const page=await browser.newPage({viewport:{width:1440,height:810}});
+  const page=await browser.newPage({
+    viewport:phone?{width:428,height:926}:{width:1440,height:810},
+    hasTouch:phone,deviceScaleFactor:phone?2:1
+  });
   const errors=[],requests=[];
   page.on('pageerror',e=>errors.push(e.message));
   page.on('request',r=>{if(r.url().startsWith('http'))requests.push(new URL(r.url()).hostname);});
@@ -35,7 +39,9 @@ const manual=process.argv.includes('--import');
     async function hit(id){
       const b=(await get()).buttons.find(b=>b.id===id);assert.ok(b,id);
       const s=await page.locator('#stage').boundingBox();
-      await page.mouse.click(s.x+s.width*(b.x+b.w/2)/1920,s.y+s.height*(b.y+b.h/2)/1080);
+      const u=(b.x+b.w/2)/1920,v=(b.y+b.h/2)/1080;
+      if(phone)await page.touchscreen.tap(s.x+s.width*(1-v),s.y+s.height*u);
+      else await page.mouse.click(s.x+s.width*u,s.y+s.height*v);
     }
     assert.equal((await get()).mode,'title');
     await hit('matrix');
@@ -63,7 +69,8 @@ const manual=process.argv.includes('--import');
     assert(!requests.some(s=>s==='huggingface.co'||s.endsWith('.hf.co')));
     await hit('matrix');await hit('grid/three');
     assert.equal((await get()).matrix.token,16);
-    console.log('PASS',browser.version(),manual?'file import with bad hash rejection':'first launch',url.startsWith('file:')?'offline replay':'cached model replay');
+    assert.deepEqual(errors,[]);
+    console.log('PASS',browser.version(),phone?'touch emulation':'desktop',manual?'file import with bad hash rejection':'first launch',url.startsWith('file:')?'offline replay':'cached model replay');
   } catch(e) {
     console.error(errors,await page.locator('#loading').allTextContents());throw e;
   } finally {await browser.close();}

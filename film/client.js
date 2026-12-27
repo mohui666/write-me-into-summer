@@ -2,8 +2,11 @@
   'use strict';
   const canvas=document.getElementById('stage'),ctx=canvas.getContext('2d',{alpha:false});
   const sr=document.getElementById('sr'),loading=document.getElementById('loading');
+  const status=document.getElementById('status'),hint=document.getElementById('hint');
   if (!SUMMER.data) SUMMER.data=await loadCheckpoint();
   if (SUMMER.site) {
+    status.textContent='正在载入本地字幕模型…';
+    hint.textContent='画册和字幕约 8 MB。首次打开需要一些时间。';
     const json=async path=>{
       const r=await fetch('film/'+path);
       if(!r.ok)throw Error(path+' '+r.status);
@@ -14,8 +17,17 @@
   }
   const {data,score,subtitle,images,audio,verified}=SUMMER;
   const art={};
-  await Promise.all(Object.keys(images).map(async k=>{
-    const img=new Image();img.src=SUMMER.site?images[k]:'data:image/webp;base64,'+images[k];await img.decode();art[k]=img;
+  const keys=Object.keys(images);
+  let loaded=0;
+  const announce=()=>{if(SUMMER.site&&!loading.dataset.failed)status.textContent='正在打开夏日画册　'+loaded+' / '+keys.length;};
+  announce();
+  await Promise.all(keys.map(async k=>{
+    const img=new Image();
+    img.src=SUMMER.site?images[k]:'data:image/webp;base64,'+images[k];
+    await img.decode();
+    art[k]=img;
+    loaded++;
+    announce();
   }));
   const key='macro-summer-live-v3';
   let memory,volatile=false,last='';try{memory=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{memory={};volatile=true;}
@@ -200,6 +212,21 @@
   loading.remove();game.update(0);redraw();requestAnimationFrame(frame);
 })().catch(error=>{
   const e=document.getElementById('loading');
-  if(e)e.textContent='本地加载遇到问题。请用新版浏览器重新打开。';
+  if(e){
+    e.dataset.failed='1';
+    const section=e.querySelector('section');
+    document.getElementById('status').textContent='画册或字幕载入失败，请重试。';
+    document.getElementById('hint').textContent='重新载入不会清除已有的本地存档。';
+    const retry=document.createElement('button');
+    retry.textContent='重新载入';
+    retry.onclick=()=>location.reload();
+    section.append(retry);
+    if(SUMMER.site){
+      const file=document.createElement('a');
+      file.href='https://github.com/mohui666/write-me-into-summer/releases/latest/download/Write-Me-into-Summer.html';
+      file.textContent='下载单文件版';
+      section.append(file);
+    }
+  }
   console.error(error);
 });
